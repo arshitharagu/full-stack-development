@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Real-Time Weather Dashboard |
+        Arshitha R
+    </title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <div class="logo">
+
+            Arshitha<span>.</span>
+
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="index.html">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="projects.html">
+                    Projects
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="weather-hero">
+
+    <h1>
+
+        🌦 Real-Time Weather Dashboard
+
+    </h1>
+
+    <p>
+
+        Search any city around the world
+        and get live weather updates using
+        JavaScript, REST APIs and
+        asynchronous programming.
+
+    </p>
+
+</section>
+
+<!-- SEARCH -->
+
+<section class="weather-section">
+
+    <div class="weather-search">
+
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter City Name..."
+        >
+
+        <button id="searchBtn">
+
+            Search Weather
+
+        </button>
+
+    </div>
+
+    <div
+        id="loading"
+        class="loading">
+
+        Loading Weather Data...
+
+    </div>
+
+    <div
+        id="errorBox"
+        class="error-box">
+
+    </div>
+
+    <div
+        id="weatherCard"
+        class="weather-card">
+
+        <h2>
+
+            Welcome
+
+        </h2>
+
+        <p>
+
+            Search any city to get
+            weather information.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="weather-features">
+
+    <h2>
+
+        Key Features
+
+    </h2>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <h3>
+                REST API Integration
+            </h3>
+
+            <p>
+
+                Retrieves real-time weather
+                information from online sources.
+
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>
+                Async / Await
+            </h3>
+
+            <p>
+
+                Uses modern asynchronous
+                JavaScript techniques.
+
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>
+                Error Handling
+            </h3>
+
+            <p>
+
+                Handles invalid city names
+                and network failures.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WEATHER INFORMATION -->
+
+<section class="weather-info">
+
+    <h2>
+
+        Weather Data Displayed
+
+    </h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-box">🌡 Temperature</div>
+
+        <div class="skill-box">💧 Humidity</div>
+
+        <div class="skill-box">💨 Wind Speed</div>
+
+        <div class="skill-box">☁ Weather Condition</div>
+
+        <div class="skill-box">🌍 City Information</div>
+
+        <div class="skill-box">⚡ Live API Data</div>
+
+    </div>
+
+</section>
+
+<!-- TECHNOLOGIES -->
+
+<section class="services">
+
+    <h2>
+
+        Technologies Used
+
+    </h2>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <h3>HTML5</h3>
+
+            <p>
+
+                Semantic and structured web design.
+
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>CSS3</h3>
+
+            <p>
+
+                Responsive layouts and styling.
+
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>JavaScript</h3>
+
+            <p>
+
+                Dynamic rendering and API handling.
+
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>REST API</h3>
+
+            <p>
+
+                Real-time weather data integration.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+
+        © 2026 Arshitha R
+
+    </p>
+
+    <p>
+
+        Real-Time Weather Dashboard
+
+    </p>
+
+    <p>
+
+        Built using HTML • CSS • JavaScript • REST API
+
+    </p>
+
+</footer>
+
+<script src="weather.js"></script>
+
+</body>
+
+</html>
